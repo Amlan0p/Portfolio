@@ -58,7 +58,7 @@ Then open `index.html` in your browser.
 
 <p align="center">
   <a href="https://github.com/Amlan0p">
-    <img src="https://img.shields.io/badge/Visit__My-Visit_GITHUB-38bdf8?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo">
+    <img src="https://img.shields.io/badge/Visit__My-GITHUB-38bdf8?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo">
   </a>
 </p>
 <p align="center">
