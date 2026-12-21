@@ -1,7 +1,8 @@
 # 📚 Amlan Kar | Bookshelf Portfolio
 
+```bash
 My portfolio as an animated 3D bookshelf. Each book is a part of my story: pull one out and open it.
-
+```
 ---
 
 <p align="center">
