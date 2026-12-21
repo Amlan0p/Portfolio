@@ -56,4 +56,20 @@ Then open `index.html` in your browser.
 
 ## 🤝 Connect
 
+<p align="center">
+  <a href="https://github.com/Amlan0p">
+    <img src="https://img.shields.io/badge/GITHUB-38bdf8?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo">
+  </a>
+</p>
+<p align="center">
+  <a href="https://amlan0p.github.io/Portfolio/">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Portfolio-38bdf8?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo">
+  </a>
+</p>
+<p align="center">
+  <a href="https://amlan0p.github.io/Portfolio/">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Portfolio-38bdf8?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo">
+  </a>
+</p>
+
 [GitHub](https://github.com/Amlan0p) · [LinkedIn](https://www.linkedin.com/in/amlan-kar-961b7b43b) · [amlankar00@gmail.com](mailto:amlankar00@gmail.com)
