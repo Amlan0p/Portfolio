@@ -62,13 +62,13 @@ Then open `index.html` in your browser.
   </a>
 </p>
 <p align="center">
-  <a href="https://amlan0p.github.io/Portfolio/">
-    <img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Portfolio-38bdf8?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo">
+  <a href="https://www.linkedin.com/in/amlan-kar-961b7b43b?utm_source=share_via&utm_content=profile&utm_medium=member_android">
+    <img src="https://img.shields.io/badge/Visit_My-LINKDIN-38bdf8?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo">
   </a>
 </p>
 <p align="center">
-  <a href="https://amlan0p.github.io/Portfolio/">
-    <img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Portfolio-38bdf8?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo">
+  <a href="amlankar00@gmail.com">
+    <img src="https://img.shields.io/badge/Send_Me-MAIL-38bdf8?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo">
   </a>
 </p>
 
