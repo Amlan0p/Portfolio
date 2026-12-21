@@ -12,7 +12,6 @@ My portfolio as an animated 3D bookshelf. Each book is a part of my story: pull 
 
 ---
 
-
 ## ✨ Highlights
 
 - 📖 3D bookshelf with spine-to-cover transitions
@@ -21,6 +20,8 @@ My portfolio as an animated 3D bookshelf. Each book is a part of my story: pull 
 - 🚀 Project books with links to code and demos
 - 🟢 Open to work, with contact links
 - 📱 Drag, scroll, tap or use the arrow keys
+
+---
 
 ## 📚 On the shelf
 
@@ -31,11 +32,15 @@ My portfolio as an animated 3D bookshelf. Each book is a part of my story: pull 
 | Projects | [Hidden India](https://github.com/Amlan0p/Hidden-India), [Precursor-X](https://github.com/Amlan0p/Precursor-x), [Health-Care](https://github.com/Amlan0p/Health-Care), [BidDrive](https://github.com/Amlan0p/Bid-Drive), [Todo-List](https://github.com/Amlan0p/Todo-List), [SmartMart](https://github.com/Amlan0p/SmartMart-Sales-Analysis), This Portfolio |
 | Contact | GitHub, LinkedIn, email |
 
+---
+
 ## 🛠️ Tech
 
 HTML · CSS · JavaScript · Canvas · SVG · Web Animations API
 
 No frameworks and no build step. The whole site is one `index.html`.
+
+---
 
 ## 💻 Run locally
 
@@ -45,6 +50,8 @@ cd Portfolio
 ```
 
 Then open `index.html` in your browser.
+
+---
 
 ## 🤝 Connect
 
