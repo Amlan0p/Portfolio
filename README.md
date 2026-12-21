@@ -2,7 +2,16 @@
 
 My portfolio as an animated 3D bookshelf. Each book is a part of my story: pull one out and open it.
 
-🔗 **[Open the demo](https://amlan0p.github.io/Portfolio/)**
+---
+
+<p align="center">
+  <a href="https://amlan0p.github.io/Portfolio/">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Portfolio-38bdf8?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo">
+  </a>
+</p>
+
+---
+
 
 ## ✨ Highlights
 
