@@ -31,7 +31,7 @@ Each book is a part of my story: pull one out and open it.
 |---|---|
 | About | About me, My Timeline |
 | Internships | AI-ML, Data Analytics with Python and Power BI |
-| Projects | [Hidden India](https://github.com/Amlan0p/Hidden-India), [Precursor-X](https://github.com/Amlan0p/Precursor-x), [Health-Care](https://github.com/Amlan0p/Health-Care), [BidDrive](https://github.com/Amlan0p/Bid-Drive), [Todo-List](https://github.com/Amlan0p/Todo-List), [SmartMart](https://github.com/Amlan0p/SmartMart-Sales-Analysis), This Portfolio |
+| Projects | [Hidden India](https://github.com/Amlan0p/Hidden-India), [Precursor-X](https://github.com/Amlan0p/Precursor-x), [Health-Care](https://github.com/Amlan0p/Health-Care), [BidDrive](https://github.com/Amlan0p/Bid-Drive), [Todo-List](https://github.com/Amlan0p/Todo-List), [SmartMart](https://github.com/Amlan0p/SmartMart-Sales-Analysis), [This Portfolio](https://github.com/Amlan0p/Portfolio) |
 | Contact | GitHub, LinkedIn, email |
 
 ---
