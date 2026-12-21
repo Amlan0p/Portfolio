@@ -71,5 +71,3 @@ Then open `index.html` in your browser.
     <img src="https://img.shields.io/badge/Send_Me-MAIL-38bdf8?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo">
   </a>
 </p>
-
-[GitHub](https://github.com/Amlan0p) · [LinkedIn](https://www.linkedin.com/in/amlan-kar-961b7b43b) · [amlankar00@gmail.com](mailto:amlankar00@gmail.com)
