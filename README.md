@@ -8,7 +8,7 @@ Each book is a part of my story: pull one out and open it.
 
 <p align="center">
   <a href="https://amlan0p.github.io/Portfolio/">
-    <img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Portfolio-38bdf8?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-Visit_MY_Portfolio-38bdf8?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo">
   </a>
 </p>
 
@@ -62,9 +62,9 @@ Then open `index.html` in your browser.
     <img src="https://img.shields.io/badge/Visit_My-GITHUB-f97316?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo">
   </a>
   <a href="https://www.linkedin.com/in/amlan-kar-961b7b43b?utm_source=share_via&utm_content=profile&utm_medium=member_android">
-    <img src="https://img.shields.io/badge/Visit_My-LINKDIN-84cc16?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo">
+    <img src="https://img.shields.io/badge/Visit_My-LINKEDIN-84cc16?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo">
   </a>
-  <a href="amlankar00@gmail.com">
+  <a href="mailto:amlankar00@gmail.com">
     <img src="https://img.shields.io/badge/Send_Me-MAIL-eab308?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo">
   </a>
 </p>
