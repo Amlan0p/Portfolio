@@ -29,18 +29,15 @@ Rather than a standard scrolling resume site, this portfolio invites visitors be
 
 ## Screenshots
 
-<table>
-  <tr>
-    <td width="50%">
-      <img src="docs/screenshots/curtain.png" alt="WebGL Red Velvet Theater Curtain" />
-      <p align="center"><strong>WebGL Velvet Curtain</strong> — Custom GLSL cloth shaders with damask texture & gold embossing</p>
-    </td>
-    <td width="50%">
-      <img src="docs/screenshots/book-open.png" alt="Animated Two-Page Book Spread" />
-      <p align="center"><strong>Animated Book Spread</strong> — Two-page flip modal with unique SVG motif per book</p>
-    </td>
-  </tr>
-</table>
+### WebGL Red Velvet Theater Curtain
+<img src="docs/screenshots/curtain.png" alt="WebGL Red Velvet Theater Curtain" width="100%" />
+<p align="center"><em>Custom GLSL cloth shaders with procedurally painted damask velvet texture, gold border &amp; hover wave physics.</em></p>
+
+<br />
+
+### Animated Book Spread
+<img src="docs/screenshots/book-open.png" alt="Animated Two-Page Book Spread" width="100%" />
+<p align="center"><em>Web Animations API two-page flip modal with a unique inline SVG line-drawing motif for each volume.</em></p>
 
 ---
 
